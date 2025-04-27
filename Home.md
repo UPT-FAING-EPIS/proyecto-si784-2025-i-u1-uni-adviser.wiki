@@ -1,7 +1,7 @@
 # Sistema DataFiller
 
 ## Descripción
-**DataFiller** es un sistema web desarrollado en PHP bajo el patrón **MVC**, que permite registrar usuarios y administrar sus planes de uso de datos. Se utiliza **Visual Studio Code** como entorno de desarrollo y **XAMPP** como servidor local.
+**DataFiller** es un sistema web desarrollado en PHP bajo el patrón **MVC**, que permite generar datos de prueba realistas y consistentes para bases de datos, permitiendo a desarrolladores y equipos de aseguramiento de calidad (QA) realizar pruebas más precisas y eficientes. Al automatizar la creación de datos sintéticos que respeten la estructura y las restricciones de las bases de datos, DataFiller contribuye a mejorar la calidad del software y reducir el tiempo de desarrollo, sin comprometer la seguridad ni la privacidad. Se utiliza **Visual Studio Code** como entorno de desarrollo y un servidor de **ELASTIKA** para tener el sistema en la nube.
 
 ---
 
