@@ -49,7 +49,7 @@
 
 # 🚀 Roadmap de Versiones
 
-## ✅ Versión 1.0.0 — (Lanzamiento Inicial - Julio 2025)
+## ✅ Versión 1.0.0 — (Lanzamiento Inicial - Abril 2025)
 - Registro de nuevos usuarios.
 - Solicitud de soporte técnico.
 - Cancelación de suscripción premium.
@@ -62,7 +62,7 @@
 
 ---
 
-## 🛠️ Versión 2.0.0 — (En Progreso - Noviembre 2025)
+## 🛠️ Versión 2.0.0 — (En Progreso - Mayo 2025)
 - Configuración de cantidad de registros a generar.
 - Visualización previa de datos generados.
 - Manejo de relaciones entre tablas.
@@ -75,7 +75,7 @@
 
 ---
 
-## 🧠 Versión 3.0.0 — (En Planificación - Marzo 2026)
+## 🧠 Versión 3.0.0 — (En Planificación - Junio 2025)
 - Gestión de restricciones de integridad.
 - Carga de esquemas NoSQL.
 - Generación de datos personalizados por industria.
